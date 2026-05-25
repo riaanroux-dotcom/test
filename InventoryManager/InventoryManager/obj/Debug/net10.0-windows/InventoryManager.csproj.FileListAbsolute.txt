@@ -1,0 +1,17 @@
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\bin\Debug\net10.0-windows\InventoryManager.exe
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\bin\Debug\net10.0-windows\InventoryManager.deps.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\bin\Debug\net10.0-windows\InventoryManager.runtimeconfig.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\bin\Debug\net10.0-windows\InventoryManager.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\bin\Debug\net10.0-windows\InventoryManager.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.Form1.resources
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.csproj.GenerateResource.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.AssemblyInfoInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.AssemblyInfo.cs
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.csproj.CoreCompileInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.sourcelink.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\refint\InventoryManager.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.genruntimeconfig.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\ref\InventoryManager.dll
