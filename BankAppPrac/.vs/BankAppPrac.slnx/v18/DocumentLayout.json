@@ -1,0 +1,50 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\BankAppPrac\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{919B49E4-82ED-4E04-AEAD-10F2AC298B8E}|BankAppPrac\\BankAppPrac.csproj|c:\\users\\user-pc\\desktop\\exam_practice_project\\exam_project_practice\\bankappprac\\bankappprac\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{919B49E4-82ED-4E04-AEAD-10F2AC298B8E}|BankAppPrac\\BankAppPrac.csproj|solutionrelative:bankappprac\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94A059CB-99DE-4965-8D35-2D3FDA5CB902}|InventoryManager\\InventoryManager.csproj|C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\InventoryManager\\inventorymanager\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\BankAppPrac\\BankAppPrac\\Form1.cs",
+              "RelativeDocumentMoniker": "BankAppPrac\\Form1.cs",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\BankAppPrac\\BankAppPrac\\Form1.cs [Design]",
+              "RelativeToolTip": "BankAppPrac\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T12:22:02.129Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\InventoryManager\\InventoryManager\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\InventoryManager\\InventoryManager\\Form1.cs",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\InventoryManager\\InventoryManager\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\InventoryManager\\InventoryManager\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T10:45:28.101Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

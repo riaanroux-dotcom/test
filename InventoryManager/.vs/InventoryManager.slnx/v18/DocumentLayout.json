@@ -3,11 +3,19 @@
   "WorkspaceRootPath": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\InventoryManager\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{94A059CB-99DE-4965-8D35-2D3FDA5CB902}|InventoryManager\\InventoryManager.csproj|c:\\users\\user-pc\\desktop\\exam_practice_project\\exam_project_practice\\inventorymanager\\inventorymanager\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{94A059CB-99DE-4965-8D35-2D3FDA5CB902}|InventoryManager\\InventoryManager.csproj|solutionrelative:inventorymanager\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{53AC5AE8-37C4-7939-E43F-DB4630AD3A61}|InventoryManager\\InventoryManager.csproj|c:\\users\\user-pc\\desktop\\exam_practice_project\\exam_project_practice\\inventorymanager\\inventorymanager\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53AC5AE8-37C4-7939-E43F-DB4630AD3A61}|InventoryManager\\InventoryManager.csproj|solutionrelative:inventorymanager\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{94A059CB-99DE-4965-8D35-2D3FDA5CB902}|InventoryManager\\InventoryManager.csproj|c:\\users\\user-pc\\desktop\\exam_practice_project\\exam_project_practice\\inventorymanager\\inventorymanager\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{53AC5AE8-37C4-7939-E43F-DB4630AD3A61}|InventoryManager\\InventoryManager.csproj|c:\\users\\user-pc\\desktop\\exam_practice_project\\exam_project_practice\\inventorymanager\\inventorymanager\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53AC5AE8-37C4-7939-E43F-DB4630AD3A61}|InventoryManager\\InventoryManager.csproj|solutionrelative:inventorymanager\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53AC5AE8-37C4-7939-E43F-DB4630AD3A61}|InventoryManager\\InventoryManager.csproj|c:\\users\\user-pc\\desktop\\exam_practice_project\\exam_project_practice\\inventorymanager\\inventorymanager\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53AC5AE8-37C4-7939-E43F-DB4630AD3A61}|InventoryManager\\InventoryManager.csproj|solutionrelative:inventorymanager\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94A059CB-99DE-4965-8D35-2D3FDA5CB902}|InventoryManager\\InventoryManager.csproj|C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\InventoryManager\\inventorymanager\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{94A059CB-99DE-4965-8D35-2D3FDA5CB902}|InventoryManager\\InventoryManager.csproj|solutionrelative:inventorymanager\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -18,8 +26,33 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\InventoryManager\\InventoryManager\\Form1.cs",
+              "RelativeDocumentMoniker": "InventoryManager\\Form1.cs",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\InventoryManager\\InventoryManager\\Form1.cs [Design]",
+              "RelativeToolTip": "InventoryManager\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T12:05:58.18Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\InventoryManager\\InventoryManager\\Product.cs",
+              "RelativeDocumentMoniker": "InventoryManager\\Product.cs",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\InventoryManager\\InventoryManager\\Product.cs",
+              "RelativeToolTip": "InventoryManager\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:56:04.163Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -28,22 +61,21 @@
               "RelativeDocumentMoniker": "InventoryManager\\Form1.cs",
               "ToolTip": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\InventoryManager\\InventoryManager\\Form1.cs",
               "RelativeToolTip": "InventoryManager\\Form1.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAwwDkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwAwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-25T11:15:51.781Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\InventoryManager\\InventoryManager\\Form1.cs",
               "RelativeDocumentMoniker": "InventoryManager\\Form1.cs",
               "ToolTip": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\InventoryManager\\InventoryManager\\Form1.cs [Design]",
               "RelativeToolTip": "InventoryManager\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-25T10:45:28.101Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-05-25T10:45:28.101Z"
             }
           ]
         }

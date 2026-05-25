@@ -3,6 +3,7 @@ namespace InventoryManager
     public partial class Form1 : Form
     {
         int totalStock = 50;
+        Product stock = new Product("Biltong", 50);
         public Form1()
         {
             InitializeComponent();
