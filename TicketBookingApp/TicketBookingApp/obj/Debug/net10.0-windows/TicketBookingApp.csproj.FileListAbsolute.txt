@@ -1,0 +1,17 @@
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\bin\Debug\net10.0-windows\TicketBookingApp.exe
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\bin\Debug\net10.0-windows\TicketBookingApp.deps.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\bin\Debug\net10.0-windows\TicketBookingApp.runtimeconfig.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\bin\Debug\net10.0-windows\TicketBookingApp.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\bin\Debug\net10.0-windows\TicketBookingApp.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\obj\Debug\net10.0-windows\TicketBookingApp.Form1.resources
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\obj\Debug\net10.0-windows\TicketBookingApp.csproj.GenerateResource.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\obj\Debug\net10.0-windows\TicketBookingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\obj\Debug\net10.0-windows\TicketBookingApp.AssemblyInfoInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\obj\Debug\net10.0-windows\TicketBookingApp.AssemblyInfo.cs
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\obj\Debug\net10.0-windows\TicketBookingApp.csproj.CoreCompileInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\obj\Debug\net10.0-windows\TicketBookingApp.sourcelink.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\obj\Debug\net10.0-windows\TicketBookingApp.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\obj\Debug\net10.0-windows\refint\TicketBookingApp.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\obj\Debug\net10.0-windows\TicketBookingApp.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\obj\Debug\net10.0-windows\TicketBookingApp.genruntimeconfig.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\TicketBookingApp\TicketBookingApp\obj\Debug\net10.0-windows\ref\TicketBookingApp.dll
