@@ -1,0 +1,17 @@
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\bin\Debug\net10.0-windows\GradeCalculator.exe
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\bin\Debug\net10.0-windows\GradeCalculator.deps.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\bin\Debug\net10.0-windows\GradeCalculator.runtimeconfig.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\bin\Debug\net10.0-windows\GradeCalculator.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\bin\Debug\net10.0-windows\GradeCalculator.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\obj\Debug\net10.0-windows\GradeCalculator.Form1.resources
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\obj\Debug\net10.0-windows\GradeCalculator.csproj.GenerateResource.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\obj\Debug\net10.0-windows\GradeCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\obj\Debug\net10.0-windows\GradeCalculator.AssemblyInfoInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\obj\Debug\net10.0-windows\GradeCalculator.AssemblyInfo.cs
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\obj\Debug\net10.0-windows\GradeCalculator.csproj.CoreCompileInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\obj\Debug\net10.0-windows\GradeCalculator.sourcelink.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\obj\Debug\net10.0-windows\GradeCalculator.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\obj\Debug\net10.0-windows\refint\GradeCalculator.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\obj\Debug\net10.0-windows\GradeCalculator.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\obj\Debug\net10.0-windows\GradeCalculator.genruntimeconfig.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GradeCalculator\GradeCalculator\obj\Debug\net10.0-windows\ref\GradeCalculator.dll
