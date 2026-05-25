@@ -1,0 +1,17 @@
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\bin\Debug\net10.0-windows\Library2.0.exe
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\bin\Debug\net10.0-windows\Library2.0.deps.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\bin\Debug\net10.0-windows\Library2.0.runtimeconfig.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\bin\Debug\net10.0-windows\Library2.0.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\bin\Debug\net10.0-windows\Library2.0.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\obj\Debug\net10.0-windows\Library2._0.Form1.resources
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\obj\Debug\net10.0-windows\Library2.0.csproj.GenerateResource.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\obj\Debug\net10.0-windows\Library2.0.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\obj\Debug\net10.0-windows\Library2.0.AssemblyInfoInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\obj\Debug\net10.0-windows\Library2.0.AssemblyInfo.cs
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\obj\Debug\net10.0-windows\Library2.0.csproj.CoreCompileInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\obj\Debug\net10.0-windows\Library2.0.sourcelink.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\obj\Debug\net10.0-windows\Library2.0.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\obj\Debug\net10.0-windows\refint\Library2.0.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\obj\Debug\net10.0-windows\Library2.0.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\obj\Debug\net10.0-windows\Library2.0.genruntimeconfig.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\Library2.0\Library2.0\obj\Debug\net10.0-windows\ref\Library2.0.dll

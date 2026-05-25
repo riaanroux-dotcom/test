@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\Library2.0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D6077A98-9959-40E4-ADE9-A142089FEF6D}|Library2.0\\Library2.0.csproj|c:\\users\\user-pc\\desktop\\exam_practice_project\\exam_project_practice\\library2.0\\library2.0\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6077A98-9959-40E4-ADE9-A142089FEF6D}|Library2.0\\Library2.0.csproj|solutionrelative:library2.0\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6077A98-9959-40E4-ADE9-A142089FEF6D}|Library2.0\\Library2.0.csproj|c:\\users\\user-pc\\desktop\\exam_practice_project\\exam_project_practice\\library2.0\\library2.0\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6077A98-9959-40E4-ADE9-A142089FEF6D}|Library2.0\\Library2.0.csproj|solutionrelative:library2.0\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6077A98-9959-40E4-ADE9-A142089FEF6D}|Library2.0\\Library2.0.csproj|c:\\users\\user-pc\\desktop\\exam_practice_project\\exam_project_practice\\library2.0\\library2.0\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D6077A98-9959-40E4-ADE9-A142089FEF6D}|Library2.0\\Library2.0.csproj|solutionrelative:library2.0\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\Library2.0\\Library2.0\\Form1.cs",
+              "RelativeDocumentMoniker": "Library2.0\\Form1.cs",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\Library2.0\\Library2.0\\Form1.cs",
+              "RelativeToolTip": "Library2.0\\Form1.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wBoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T14:19:51.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\Library2.0\\Library2.0\\Book.cs",
+              "RelativeDocumentMoniker": "Library2.0\\Book.cs",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\Library2.0\\Library2.0\\Book.cs",
+              "RelativeToolTip": "Library2.0\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T14:02:50.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\Library2.0\\Library2.0\\Form1.cs",
+              "RelativeDocumentMoniker": "Library2.0\\Form1.cs",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\Library2.0\\Library2.0\\Form1.cs [Design]",
+              "RelativeToolTip": "Library2.0\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T14:02:20.065Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
