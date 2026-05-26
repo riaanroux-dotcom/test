@@ -1,0 +1,17 @@
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\bin\Debug\net10.0-windows\CityToggle.exe
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\bin\Debug\net10.0-windows\CityToggle.deps.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\bin\Debug\net10.0-windows\CityToggle.runtimeconfig.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\bin\Debug\net10.0-windows\CityToggle.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\bin\Debug\net10.0-windows\CityToggle.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\obj\Debug\net10.0-windows\CityToggle.Form1.resources
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\obj\Debug\net10.0-windows\CityToggle.csproj.GenerateResource.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\obj\Debug\net10.0-windows\CityToggle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\obj\Debug\net10.0-windows\CityToggle.AssemblyInfoInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\obj\Debug\net10.0-windows\CityToggle.AssemblyInfo.cs
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\obj\Debug\net10.0-windows\CityToggle.csproj.CoreCompileInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\obj\Debug\net10.0-windows\CityToggle.sourcelink.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\obj\Debug\net10.0-windows\CityToggle.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\obj\Debug\net10.0-windows\refint\CityToggle.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\obj\Debug\net10.0-windows\CityToggle.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\obj\Debug\net10.0-windows\CityToggle.genruntimeconfig.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CityToggle\CityToggle\obj\Debug\net10.0-windows\ref\CityToggle.dll
