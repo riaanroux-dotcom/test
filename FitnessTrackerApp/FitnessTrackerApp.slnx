@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FitnessTrackerApp/FitnessTrackerApp.csproj" />
+  <Project Path="FitnessTrackerTests/FitnessTrackerTests.csproj" />
+</Solution>

@@ -1,0 +1,17 @@
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\bin\Debug\net10.0-windows\GymFunctionality.exe
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\bin\Debug\net10.0-windows\GymFunctionality.deps.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\bin\Debug\net10.0-windows\GymFunctionality.runtimeconfig.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\bin\Debug\net10.0-windows\GymFunctionality.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\bin\Debug\net10.0-windows\GymFunctionality.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\obj\Debug\net10.0-windows\GymFunctionality.Form1.resources
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\obj\Debug\net10.0-windows\GymFunctionality.csproj.GenerateResource.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\obj\Debug\net10.0-windows\GymFunctionality.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\obj\Debug\net10.0-windows\GymFunctionality.AssemblyInfoInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\obj\Debug\net10.0-windows\GymFunctionality.AssemblyInfo.cs
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\obj\Debug\net10.0-windows\GymFunctionality.csproj.CoreCompileInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\obj\Debug\net10.0-windows\GymFunctionality.sourcelink.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\obj\Debug\net10.0-windows\GymFunctionality.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\obj\Debug\net10.0-windows\refint\GymFunctionality.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\obj\Debug\net10.0-windows\GymFunctionality.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\obj\Debug\net10.0-windows\GymFunctionality.genruntimeconfig.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\GymFunctionality\GymFunctionality\obj\Debug\net10.0-windows\ref\GymFunctionality.dll

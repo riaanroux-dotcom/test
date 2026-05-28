@@ -1,0 +1,17 @@
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\bin\Debug\net10.0-windows\MmebershipRecordsDashboard.exe
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\bin\Debug\net10.0-windows\MmebershipRecordsDashboard.deps.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\bin\Debug\net10.0-windows\MmebershipRecordsDashboard.runtimeconfig.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\bin\Debug\net10.0-windows\MmebershipRecordsDashboard.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\bin\Debug\net10.0-windows\MmebershipRecordsDashboard.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\obj\Debug\net10.0-windows\MmebershipRecordsDashboard.Form1.resources
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\obj\Debug\net10.0-windows\MmebershipRecordsDashboard.csproj.GenerateResource.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\obj\Debug\net10.0-windows\MmebershipRecordsDashboard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\obj\Debug\net10.0-windows\MmebershipRecordsDashboard.AssemblyInfoInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\obj\Debug\net10.0-windows\MmebershipRecordsDashboard.AssemblyInfo.cs
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\obj\Debug\net10.0-windows\MmebershipRecordsDashboard.csproj.CoreCompileInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\obj\Debug\net10.0-windows\MmebershipRecordsDashboard.sourcelink.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\obj\Debug\net10.0-windows\MmebershipRecordsDashboard.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\obj\Debug\net10.0-windows\refint\MmebershipRecordsDashboard.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\obj\Debug\net10.0-windows\MmebershipRecordsDashboard.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\obj\Debug\net10.0-windows\MmebershipRecordsDashboard.genruntimeconfig.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\MmebershipRecordsDashboard\MmebershipRecordsDashboard\obj\Debug\net10.0-windows\ref\MmebershipRecordsDashboard.dll

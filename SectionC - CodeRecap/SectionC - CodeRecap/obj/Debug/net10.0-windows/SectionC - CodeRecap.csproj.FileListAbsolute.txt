@@ -1,0 +1,17 @@
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\bin\Debug\net10.0-windows\SectionC - CodeRecap.exe
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\bin\Debug\net10.0-windows\SectionC - CodeRecap.deps.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\bin\Debug\net10.0-windows\SectionC - CodeRecap.runtimeconfig.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\bin\Debug\net10.0-windows\SectionC - CodeRecap.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\bin\Debug\net10.0-windows\SectionC - CodeRecap.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\obj\Debug\net10.0-windows\SectionC___CodeRecap.Form1.resources
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\obj\Debug\net10.0-windows\SectionC - CodeRecap.csproj.GenerateResource.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\obj\Debug\net10.0-windows\SectionC - CodeRecap.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\obj\Debug\net10.0-windows\SectionC - CodeRecap.AssemblyInfoInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\obj\Debug\net10.0-windows\SectionC - CodeRecap.AssemblyInfo.cs
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\obj\Debug\net10.0-windows\SectionC - CodeRecap.csproj.CoreCompileInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\obj\Debug\net10.0-windows\SectionC - CodeRecap.sourcelink.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\obj\Debug\net10.0-windows\SectionC - CodeRecap.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\obj\Debug\net10.0-windows\refint\SectionC - CodeRecap.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\obj\Debug\net10.0-windows\SectionC - CodeRecap.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\obj\Debug\net10.0-windows\SectionC - CodeRecap.genruntimeconfig.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SectionC - CodeRecap\SectionC - CodeRecap\obj\Debug\net10.0-windows\ref\SectionC - CodeRecap.dll

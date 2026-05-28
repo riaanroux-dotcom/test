@@ -1,0 +1,17 @@
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\bin\Debug\net10.0-windows\CodePractice.exe
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\bin\Debug\net10.0-windows\CodePractice.deps.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\bin\Debug\net10.0-windows\CodePractice.runtimeconfig.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\bin\Debug\net10.0-windows\CodePractice.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\bin\Debug\net10.0-windows\CodePractice.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\obj\Debug\net10.0-windows\CodePractice.Form1.resources
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\obj\Debug\net10.0-windows\CodePractice.csproj.GenerateResource.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\obj\Debug\net10.0-windows\CodePractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\obj\Debug\net10.0-windows\CodePractice.AssemblyInfoInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\obj\Debug\net10.0-windows\CodePractice.AssemblyInfo.cs
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\obj\Debug\net10.0-windows\CodePractice.csproj.CoreCompileInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\obj\Debug\net10.0-windows\CodePractice.sourcelink.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\obj\Debug\net10.0-windows\CodePractice.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\obj\Debug\net10.0-windows\refint\CodePractice.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\obj\Debug\net10.0-windows\CodePractice.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\obj\Debug\net10.0-windows\CodePractice.genruntimeconfig.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\CodePractice\CodePractice\obj\Debug\net10.0-windows\ref\CodePractice.dll

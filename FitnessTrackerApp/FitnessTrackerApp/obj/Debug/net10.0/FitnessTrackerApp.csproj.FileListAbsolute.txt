@@ -1,0 +1,15 @@
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\FitnessTrackerApp\FitnessTrackerApp\bin\Debug\net10.0\FitnessTrackerApp.exe
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\FitnessTrackerApp\FitnessTrackerApp\bin\Debug\net10.0\FitnessTrackerApp.deps.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\FitnessTrackerApp\FitnessTrackerApp\bin\Debug\net10.0\FitnessTrackerApp.runtimeconfig.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\FitnessTrackerApp\FitnessTrackerApp\bin\Debug\net10.0\FitnessTrackerApp.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\FitnessTrackerApp\FitnessTrackerApp\bin\Debug\net10.0\FitnessTrackerApp.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\FitnessTrackerApp\FitnessTrackerApp\obj\Debug\net10.0\FitnessTrackerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\FitnessTrackerApp\FitnessTrackerApp\obj\Debug\net10.0\FitnessTrackerApp.AssemblyInfoInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\FitnessTrackerApp\FitnessTrackerApp\obj\Debug\net10.0\FitnessTrackerApp.AssemblyInfo.cs
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\FitnessTrackerApp\FitnessTrackerApp\obj\Debug\net10.0\FitnessTrackerApp.csproj.CoreCompileInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\FitnessTrackerApp\FitnessTrackerApp\obj\Debug\net10.0\FitnessTrackerApp.sourcelink.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\FitnessTrackerApp\FitnessTrackerApp\obj\Debug\net10.0\FitnessTrackerApp.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\FitnessTrackerApp\FitnessTrackerApp\obj\Debug\net10.0\refint\FitnessTrackerApp.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\FitnessTrackerApp\FitnessTrackerApp\obj\Debug\net10.0\FitnessTrackerApp.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\FitnessTrackerApp\FitnessTrackerApp\obj\Debug\net10.0\FitnessTrackerApp.genruntimeconfig.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\FitnessTrackerApp\FitnessTrackerApp\obj\Debug\net10.0\ref\FitnessTrackerApp.dll

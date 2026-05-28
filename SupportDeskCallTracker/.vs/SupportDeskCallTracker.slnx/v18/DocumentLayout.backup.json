@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\SupportDeskCallTracker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4130ECD0-D236-953A-2B88-813074E29B76}|SupportDeskCallTracker\\SupportDeskCallTracker.csproj|c:\\users\\user-pc\\desktop\\exam_practice_project\\exam_project_practice\\supportdeskcalltracker\\supportdeskcalltracker\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4130ECD0-D236-953A-2B88-813074E29B76}|SupportDeskCallTracker\\SupportDeskCallTracker.csproj|solutionrelative:supportdeskcalltracker\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\SupportDeskCallTracker\\SupportDeskCallTracker\\Form1.cs",
+              "RelativeDocumentMoniker": "SupportDeskCallTracker\\Form1.cs",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\Exam_Practice_Project\\Exam_Project_Practice\\SupportDeskCallTracker\\SupportDeskCallTracker\\Form1.cs",
+              "RelativeToolTip": "SupportDeskCallTracker\\Form1.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAnwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T11:53:04.008Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\bin\Debug\net10.0-windows\SupportDeskCallTracker.exe
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\bin\Debug\net10.0-windows\SupportDeskCallTracker.deps.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\bin\Debug\net10.0-windows\SupportDeskCallTracker.runtimeconfig.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\bin\Debug\net10.0-windows\SupportDeskCallTracker.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\bin\Debug\net10.0-windows\SupportDeskCallTracker.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\obj\Debug\net10.0-windows\SupportDeskCallTracker.CallLog.resources
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\obj\Debug\net10.0-windows\SupportDeskCallTracker.csproj.GenerateResource.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\obj\Debug\net10.0-windows\SupportDeskCallTracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\obj\Debug\net10.0-windows\SupportDeskCallTracker.AssemblyInfoInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\obj\Debug\net10.0-windows\SupportDeskCallTracker.AssemblyInfo.cs
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\obj\Debug\net10.0-windows\SupportDeskCallTracker.csproj.CoreCompileInputs.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\obj\Debug\net10.0-windows\SupportDeskCallTracker.sourcelink.json
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\obj\Debug\net10.0-windows\SupportDeskCallTracker.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\obj\Debug\net10.0-windows\refint\SupportDeskCallTracker.dll
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\obj\Debug\net10.0-windows\SupportDeskCallTracker.pdb
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\obj\Debug\net10.0-windows\SupportDeskCallTracker.genruntimeconfig.cache
+C:\Users\user-pc\Desktop\Exam_Practice_Project\Exam_Project_Practice\SupportDeskCallTracker\SupportDeskCallTracker\obj\Debug\net10.0-windows\ref\SupportDeskCallTracker.dll
